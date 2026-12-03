@@ -1,0 +1,63 @@
+<div align="center">
+
+# Hi, I'm Umer Farooq Baig
+
+**Product Owner — Institutional Trading Platforms & AI-Augmented Delivery**  
+*Karachi, Pakistan · FinTech & Capital Markets by day · Hands-on Systems Problem-Solver after hours*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Umer%20Farooq%20Baig-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ufb)
+[![License: GNU GPLv3](https://img.shields.io/badge/Open%20Source-GNU%20GPLv3%20%2F%20AGPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](#flagship-projects)
+
+</div>
+
+---
+
+### About Me
+
+I'm a **Product Owner**, not a full-time software engineer — my day job revolves around **institutional equities, derivatives, and treasury platforms** (and scaling product delivery with multi-agent AI workflows). 
+
+Outside work, I love digging into technology that annoys or limits me in everyday life — from Bluetooth wearables trapped behind closed apps, to choppy Linux wireless headset microphones, multi-seat cloud gaming collisions, and Android car headunits that lose their boot partition on ignition — and designing **complete, zero-bloat solutions** using AI-augmented engineering. Every tool below started with a real itch I wanted scratched properly.
+
+- **Domain Focus:** Equities & Derivatives Trading Ecosystems · Treasury & FX Platforms (*HBL Infinity*, *HBL Symphony*) · Multi-Agent AI Product Delivery
+- **Builder Playground:** Kotlin / Jetpack Compose · Python · C / LADSPA / `LD_PRELOAD` · ARM Linux Kernel Modules · KDE Plasma QML / GLSL · Reverse Engineering
+- **All Work Open & Free:** Released under **GNU licenses** (`GPLv3`, `GPLv2`, `AGPLv3`) so anyone can use, study, inspect, and improve every tool while keeping derivatives open.
+
+---
+
+## Flagship Projects
+
+| Project | Problem Solved | Stack | License | Download |
+| :--- | :--- | :--- | :---: | :--- |
+| **[watch-companion](https://github.com/small2cats/watch-companion)** | Rootless Xiaomi wearable health dashboard, encrypted local SQLite vault, custom watchface gallery & streaming AI health coach without cloud lock-in | Kotlin, Jetpack Compose, Health Connect | `GPLv3` | [Latest APK](https://github.com/small2cats/watch-companion/releases/latest) |
+| **[xiaomi-watchface-toolkit](https://github.com/small2cats/xiaomi-watchface-toolkit)** | Reverse-engineered Redmi Watch 5 Lite strip-deflate `.bin` codec, EasyFace post-processor (`AOD` crash fix + burn-in shift), & procedural OLED watchface generator | Python, Pillow, RFC 1951 | `GPLv3` | [Latest Faces & Source](https://github.com/small2cats/xiaomi-watchface-toolkit/releases/latest) |
+| **[zong-pill](https://github.com/small2cats/zong-pill)** | Live Android Quick Settings tile showing remaining Zong 4G data, expiry & balance at a glance — eliminates repetitive paid USSD balance checks | Kotlin, Material 3, Android 14+ | `GPLv3` | [Latest APK](https://github.com/small2cats/zong-pill/releases/latest) |
+| **[voiceprint-gate](https://github.com/small2cats/voiceprint-gate)** | Real-time PipeWire microphone firewall (`1.4 s` lookahead C LADSPA plugin + Silero VAD + CAM++ ONNX speaker verification) that mutes background household chatter on calls | C, Python, PipeWire, ONNX Runtime | `GPLv3` | [Latest Plugin & Source](https://github.com/small2cats/voiceprint-gate/releases/latest) |
+| **[mt8163-headunit-toolkit](https://github.com/small2cats/mt8163-headunit-toolkit)** | Stops MT8163/AC8227L car headunit ACC sleep/wake bootloops at the kernel level + zero-libc ARM `CD3313` DSP utility, Thumb-2 AVB patch & hidden Settings unlocker | C (Kernel & Bare-Metal), Kotlin, Python | `GPLv2` / `GPLv3` | [Latest Binaries & APK](https://github.com/small2cats/mt8163-headunit-toolkit/releases/latest) |
+| **[sunshine-multiseat-guard](https://github.com/small2cats/sunshine-multiseat-guard)** | Lets another user game remotely via Sunshine/Moonlight without stealing the desktop seat's mouse/keyboard (`LD_PRELOAD` `uinput`/`uhid` isolator, Ryzen CCX core pinner & 4K144Hz auto-lock) | C (`LD_PRELOAD`), Python, GTK3, Sway | `GPLv3` | [Latest Guard `.so` & Source](https://github.com/small2cats/sunshine-multiseat-guard/releases/latest) |
+
+---
+
+## More Utilities & Tools
+
+| Project | Problem Solved | Stack | License | Download |
+| :--- | :--- | :--- | :---: | :--- |
+| **[solarshift-live](https://github.com/small2cats/solarshift-live)** | Living **4-season × 8-slot** KDE Plasma 6 wallpaper plugin with custom GLSL water/ambient shaders, live cloud effects, and automatic light/dark Breeze theme transitions | QML, GLSL, Python | `GPLv3` | [Wallpaper Pack & Plugin](https://github.com/small2cats/solarshift-live/releases/latest) |
+| **[tv-p2p-quiet](https://github.com/small2cats/tv-p2p-quiet)** | Tiny (`~12 KB`) rootless Android TV utility that suppresses unsolicited Wi-Fi Direct peer-discovery invitation popups on Android/Google TVs | Java, Android SDK | `GPLv3` | [Latest APK](https://github.com/small2cats/tv-p2p-quiet/releases/latest) |
+| **[agy-sync-distill](https://github.com/small2cats/agy-sync-distill)** | WAL-safe SQLite bi-directional workspace memory sync across Linux workstations (`LAN` + `Tailscale`) paired with a nightly LLM transcript-distillation pipeline | Python, SQLite, Systemd | `GPLv3` | [Latest Archive](https://github.com/small2cats/agy-sync-distill/releases/latest) |
+
+---
+
+## Upstream Open-Source Forks
+
+| Fork | Upstream | Key Additions | License | Download |
+| :--- | :--- | :--- | :---: | :--- |
+| **[StradaOS](https://github.com/small2cats/StradaOS)** (`custom-hu`) | `lordnordic-debug/StradaOS` | Cached day/night vehicle artwork, multi-slot backup, smooth fix-paced 1 Hz speedometer, quick Home/Work nav chips synced with upright screen-space offline map labels | `GPLv3` | [Custom APK](https://github.com/small2cats/StradaOS/releases/latest) |
+| **[Gadgetbridge](https://github.com/small2cats/Gadgetbridge)** (`redmi-watch5-lite-suite`) | `Freeyourgadget/Gadgetbridge` | Xiaomi SPP V2 `awaitRoom` send-window pacing (`MAX_DATA_PACKETS_IN_FLIGHT = 1`), duplicate upload/finish guards, and `WatchfaceInstallBridgeReceiver` for `watch-companion` | `AGPLv3` | [Patched APK](https://github.com/small2cats/Gadgetbridge/releases/latest) |
+
+---
+
+<div align="center">
+
+If you find any of these tools helpful, grab a verified build from **Releases** (every artifact ships with `SHA256SUMS.txt`), open an Issue, or say hello on **[LinkedIn](https://www.linkedin.com/in/ufb)**!
+
+</div>
