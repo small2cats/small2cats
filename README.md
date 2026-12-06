@@ -4,6 +4,7 @@
 
 *Karachi, Pakistan · Markets & Derivatives by day · Hands-on Systems Problem-Solver after hours*
 
+[![Website](https://img.shields.io/badge/Website-small2cats.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://small2cats.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Umer%20Farooq%20Baig-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ufb)
 [![License: GNU GPLv3](https://img.shields.io/badge/Open%20Source-GNU%20GPLv3%20%2F%20AGPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](#flagship-projects)
 
@@ -59,6 +60,6 @@ Outside work, I love digging into software and hardware limits that annoy me in 
 
 <div align="center">
 
-If you find any of these tools helpful, grab a verified build from **Releases** (every artifact ships with `SHA256SUMS.txt`), open an Issue, or say hello on **[LinkedIn](https://www.linkedin.com/in/ufb)**!
+If you find any of these tools helpful, try the live WASM trading lab at **[small2cats.github.io](https://small2cats.github.io)**, grab a verified build from **Releases** (every artifact ships with `SHA256SUMS.txt`), open an Issue, or say hello on **[LinkedIn](https://www.linkedin.com/in/ufb)**!
 
 </div>
