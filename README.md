@@ -19,7 +19,7 @@ I'm a **Product Owner**, not a full-time software engineer — my day job revolv
 Outside work, I love digging into technology that annoys or limits me in everyday life — from Bluetooth wearables trapped behind closed apps, to choppy Linux wireless headset microphones, multi-seat cloud gaming collisions, and Android car headunits that lose their boot partition on ignition — and designing **complete, zero-bloat solutions** using AI-augmented engineering. Every tool below started with a real itch I wanted scratched properly.
 
 - **Domain Focus:** Equities & Derivatives Trading Ecosystems · Treasury & FX Platforms (*HBL Infinity*, *HBL Symphony*) · Multi-Agent AI Product Delivery
-- **Builder Playground:** Kotlin / Jetpack Compose · Python · C / LADSPA / `LD_PRELOAD` · ARM Linux Kernel Modules · KDE Plasma QML / GLSL · Reverse Engineering
+- **Builder Playground:** Rust / WebAssembly · Kotlin / Jetpack Compose · Python · C / LADSPA / `LD_PRELOAD` · ARM Linux Kernel Modules · KDE Plasma QML / GLSL · Reverse Engineering
 - **All Work Open & Free:** Released under **GNU licenses** (`GPLv3`, `GPLv2`, `AGPLv3`) so anyone can use, study, inspect, and improve every tool while keeping derivatives open.
 
 ---
@@ -28,6 +28,7 @@ Outside work, I love digging into technology that annoys or limits me in everyda
 
 | Project | Problem Solved | Stack | License | Download |
 | :--- | :--- | :--- | :---: | :--- |
+| **[options-greeks-engine](https://github.com/small2cats/options-greeks-engine)** | Zero-allocation edge options Greeks (1st–3rd order), BSM/Leisen-Reimer/CRR/BS2002, discrete ex-div early exercise, SVI surface, unthrottled tick-streaming `ChainBook` (`1.34M ticks/s`) & WASM terminal | Rust, WebAssembly, C/C++/C#/Python FFI, React | `GPLv3` | [Latest Binaries & Web Bundle](https://github.com/small2cats/options-greeks-engine/releases/latest) |
 | **[watch-companion](https://github.com/small2cats/watch-companion)** | Rootless Xiaomi wearable health dashboard, encrypted local SQLite vault, custom watchface gallery & streaming AI health coach without cloud lock-in | Kotlin, Jetpack Compose, Health Connect | `GPLv3` | [Latest APK](https://github.com/small2cats/watch-companion/releases/latest) |
 | **[xiaomi-watchface-toolkit](https://github.com/small2cats/xiaomi-watchface-toolkit)** | Reverse-engineered Redmi Watch 5 Lite strip-deflate `.bin` codec, EasyFace post-processor (`AOD` crash fix + burn-in shift), & procedural OLED watchface generator | Python, Pillow, RFC 1951 | `GPLv3` | [Latest Faces & Source](https://github.com/small2cats/xiaomi-watchface-toolkit/releases/latest) |
 | **[zong-pill](https://github.com/small2cats/zong-pill)** | Live Android Quick Settings tile showing remaining Zong 4G data, expiry & balance at a glance — eliminates repetitive paid USSD balance checks | Kotlin, Material 3, Android 14+ | `GPLv3` | [Latest APK](https://github.com/small2cats/zong-pill/releases/latest) |
