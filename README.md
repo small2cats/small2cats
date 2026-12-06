@@ -2,8 +2,7 @@
 
 # Hi, I'm Umer Farooq Baig
 
-**Product Owner — Institutional Trading Platforms & AI-Augmented Delivery**  
-*Karachi, Pakistan · FinTech & Capital Markets by day · Hands-on Systems Problem-Solver after hours*
+*Karachi, Pakistan · Markets & Derivatives by day · Hands-on Systems Problem-Solver after hours*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Umer%20Farooq%20Baig-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ufb)
 [![License: GNU GPLv3](https://img.shields.io/badge/Open%20Source-GNU%20GPLv3%20%2F%20AGPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](#flagship-projects)
@@ -14,9 +13,9 @@
 
 ### About Me
 
-I'm a **Product Owner**, not a full-time software engineer — my day job revolves around **institutional equities, derivatives, and treasury platforms** (and scaling product delivery with multi-agent AI workflows). 
+My day job revolves around **equities, derivatives, and treasury trading platforms** — I'm not a full-time software engineer.
 
-Outside work, I love digging into technology that annoys or limits me in everyday life — from Bluetooth wearables trapped behind closed apps, to choppy Linux wireless headset microphones, multi-seat cloud gaming collisions, and Android car headunits that lose their boot partition on ignition — and designing **complete, zero-bloat solutions** using AI-augmented engineering. Every tool below started with a real itch I wanted scratched properly.
+Outside work, I love digging into software and hardware limits that annoy me in real life — from options chains still showing canned PNG icons instead of real P&L curves, to wearables trapped behind closed apps, choppy Linux wireless mics, multi-seat gaming collisions, and Android car headunits that bootloop on ignition — and building complete, clean fixes using AI-augmented engineering. Every tool below started with a real itch I wanted scratched properly.
 
 - **Domain Focus:** Equities & Derivatives Trading Ecosystems · Treasury & FX Platforms (*HBL Infinity*, *HBL Symphony*) · Multi-Agent AI Product Delivery
 - **Builder Playground:** Rust / WebAssembly · Kotlin / Jetpack Compose · Python · C / LADSPA / `LD_PRELOAD` · ARM Linux Kernel Modules · KDE Plasma QML / GLSL · Reverse Engineering
