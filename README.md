@@ -53,7 +53,7 @@ Outside work, I love digging into software and hardware limits that annoy me in 
 
 | Fork | Upstream | Key Additions | License | Download |
 | :--- | :--- | :--- | :---: | :--- |
-| **[StradaOS](https://github.com/small2cats/StradaOS)** (`custom-hu`) | `lordnordic-debug/StradaOS` | Cached day/night vehicle artwork, multi-slot backup, smooth fix-paced 1 Hz speedometer, quick Home/Work nav chips synced with upright screen-space offline map labels | `GPLv3` | [Custom APK](https://github.com/small2cats/StradaOS/releases/latest) |
+| **[StradaOS](https://github.com/small2cats/StradaOS)** (`custom-hu`, v2.50.0 custom) | `lordnordic-debug/StradaOS` | Cached day/night vehicle artwork, multi-slot backup, smooth fix-paced 1 Hz speedometer, quick Home/Work nav chips (upright offline map labels from PR #107 now ship upstream in 2.50.0) | `GPLv3` | [Custom APK](https://github.com/small2cats/StradaOS/releases/latest) |
 | **[Gadgetbridge](https://github.com/small2cats/Gadgetbridge)** (`redmi-watch5-lite-suite`) | `Freeyourgadget/Gadgetbridge` | Xiaomi SPP V2 `awaitRoom` send-window pacing (`MAX_DATA_PACKETS_IN_FLIGHT = 1`), duplicate upload/finish guards, and `WatchfaceInstallBridgeReceiver` for `watch-companion` | `AGPLv3` | [Patched APK](https://github.com/small2cats/Gadgetbridge/releases/latest) |
 
 ---
