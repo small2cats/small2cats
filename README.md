@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-small2cats.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://small2cats.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Umer%20Farooq%20Baig-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ufb)
-[![License: GNU GPLv3](https://img.shields.io/badge/Open%20Source-GNU%20GPLv3%20%2F%20AGPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](#flagship-projects)
+[![License: GPLv3 / AGPLv3](https://img.shields.io/badge/Open%20Source-GPLv3%20%2F%20AGPLv3-blue?style=for-the-badge)](#flagship-projects)
 
 </div>
 
@@ -20,7 +20,7 @@ Outside work, I love digging into software and hardware limits that annoy me in 
 
 - **Domain Focus:** Equities & Derivatives Trading Ecosystems · Treasury & FX Platforms (*HBL Infinity*, *HBL Symphony*) · Multi-Agent AI Product Delivery
 - **Builder Playground:** Rust / WebAssembly · Node.js ESM / MCP · Kotlin / Jetpack Compose · Python · C / LADSPA / `LD_PRELOAD` · ARM Linux Kernel Modules · KDE Plasma QML / GLSL · Reverse Engineering
-- **All Work Open & Free:** Released under **GNU licenses** (`GPLv3`, `GPLv2`, `AGPLv3`) so anyone can use, study, inspect, and improve every tool while keeping derivatives open.
+- **All Work Open & Free:** Released under **GPL / AGPL licenses** (`GPLv3`, `GPLv2`, `AGPLv3`) so anyone can use, study, inspect, and improve every tool while keeping derivatives open.
 
 ---
 
